@@ -5,94 +5,95 @@
 [![Platform - iOS](https://img.shields.io/badge/Platform-iOS%20Swift-orange?style=for-the-badge&logo=swift)](ios/)
 [![Levels - 50 Verified](https://img.shields.io/badge/Levels-50%20(BFS%20Verified)-purple?style=for-the-badge)](levels/)
 
-> 📥 **Link tải file APK trực tiếp:** [**Click vào đây để tải `snake-puzzle.apk`**](https://github.com/locsummer/snake-puzzle-slither-to-eat/raw/main/snake-puzzle.apk)
+> 📥 **Direct APK Download:** [**Click here to download `snake-puzzle.apk`**](https://github.com/locsummer/snake-puzzle-slither-to-eat/raw/main/snake-puzzle.apk)
 
 ---
 
-Một phiên bản tái hiện hoàn chỉnh, nâng cấp toàn diện và tối ưu hóa cao cấp của tựa game giải đố nổi tiếng **Snake Puzzle: Slither to Eat** (lấy cảm hứng từ cơ chế vật lý khối cứng của *Apple Worm / Snakebird*), được xây dựng chuẩn Native song song cho cả hai nền tảng:
+A complete, upgraded, and highly optimized native remake of the classic puzzle game **Snake Puzzle: Slither to Eat** (inspired by the rigid-body gravity physics of *Apple Worm / Snakebird*), built natively in parallel for both mobile platforms:
 
-- 🍏 **iOS:** Viết 100% bằng **Swift** & **SwiftUI** (Khóa cứng xoay ngang **Landscape**, hỗ trợ iOS 15.0+).
-- 🤖 **Android:** Viết 100% bằng **Kotlin** & **Jetpack Compose** (Khóa cứng xoay ngang **Landscape**, hỗ trợ Android 7.0 / SDK 24+).
-- 📦 **File cài đặt Android APK sẵn có:** Đã build sẵn file `snake-puzzle.apk` ngay tại thư mục gốc của repository!
-
----
-
-## 🌟 Những nâng cấp vượt bậc trong phiên bản Master
-
-### 1. 📱 Thiết kế chuẩn Màn hình Ngang (Landscape First)
-- Cố định xoay ngang `sensorLandscape` trên Android và `UIInterfaceOrientationLandscape` trên iOS.
-- Bố cục HUD công thái học (Ergonomic Landscape UI):
-  - **Cụm D-Pad ngón tay cái:** Bố trí bên trái (mặc định) hoặc chuyển sang bên phải trong Cài đặt để phù hợp cho người thuận tay trái/phải.
-  - **Khu vực bàn cờ giải đố trung tâm:** Tự động co giãn theo tỷ lệ màn hình (Aspect Ratio Auto-fit), tối ưu vùng hiển thị và an toàn với tai thỏ / Dynamic Island.
-  - **Cụm nút tiện ích bên phải:** Undo (hoàn tác không giới hạn), Reset (chơi lại tức thì), Skins (đổi giao diện rắn), Levels (danh sách màn chơi), Settings (cài đặt âm thanh và điều khiển).
-  - **Thanh trạng thái trên đỉnh:** Hiển thị tên Thế giới, Level hiện tại, số Táo cần ăn, số Bước đi (Moves), và Banner thông báo trạng thái.
-
-### 2. 🐍 Tạo hình nhân vật Rắn 2.5D sống động & Biểu cảm đáng yêu
-- Tạo hình Rắn hoạt hình 2.5D có chiều sâu, bóng đổ và vảy sáng bóng.
-- Mắt rắn to tròn, có tròng đen linh hoạt tự động liếc nhìn theo hướng di chuyển tiếp theo.
-- Lưỡi rắn thè ra thụt vào tinh nghịch khi trườn, má hồng dễ thương và miệng há to phấn khích khi chuẩn bị ngoạm táo.
-- Cơ thể uốn lượn mềm mại khi đổi góc và thu nhỏ dần về phía đuôi.
-
-### 3. 🎭 Hệ thống 5 Skin Rắn độc đáo (Unlockable Snake Skins)
-1. 🟢 **Emerald Viper (Lục Xà):** Màu xanh ngọc truyền thống với vảy sáng rực rỡ và đốm bụng vàng chanh.
-2. 🟡 **Golden Dragon (Kim Long):** Vảy vàng hoàng gia, mắt rồng hổ phách lấp lánh và sừng rồng mini.
-3. 🟣 **Cyber Neon (Điện Tử Viễn Tưởng):** Thân màu Cyan & Magenta phát quang rực rỡ phong cách tương lai.
-4. 🍓 **Strawberry Candy (Kẹo Dâu Tây):** Màu hồng phấn pastel ngọt ngào với đốm hạt dâu tây dễ thương.
-5. 🌑 **Shadow Phantom (Bóng Đêm Hư Vô):** Thân tím đen huyền bí viền hào quang tím ma thuật bí ẩn.
-
-### 4. 🌍 Hệ thống 50 Level hoàn chỉnh trải dài qua 5 Thế giới (100% Solvable)
-Toàn bộ 50 màn chơi đều được phân tích, mô phỏng và **kiểm chứng giải thành công 100% bằng thuật toán BFS (Breadth-First Search)**:
-- 🌿 **Thế giới 1: Green Meadows (Level 1–10):** Làm quen với cơ chế trườn, ăn táo, bắc cầu qua hố và vào cổng.
-- 💎 **Thế giới 2: Crystal Caverns (Level 11–20):** Hang động pha lê lung linh, mê cung đá hẹp và vượt bẫy gai.
-- 🏛️ **Thế giới 3: Sunken Ruins (Level 21–30):** Tàn tích cổ rêu phong ngập nước, câu đố bậc thang đa tầng và thử thách trọng lực.
-- ☁️ **Thế giới 4: Sky Citadel (Level 31–40):** Thành cổ trên mây, vực sâu thăm thẳm đòi hỏi tính toán điểm rơi chuẩn xác.
-- 🌋 **Thế giới 5: Magma Core (Level 41–50):** Dung nham rực lửa, bẫy gai dày đặc và câu đố đại sư đầy kịch tính.
-
-### 5. 🔊 Bộ vi xử lý Âm thanh Chiptune Tổng hợp (Procedural Audio Synthesizer)
-- **Nhạc nền BGM Chiptune:** Tự động phát vòng lặp nhạc nền phiêu lưu retro 8-bit nhẹ nhàng êm ái mà không tốn dung lượng tải tài nguyên âm thanh ngoài.
-- **Hiệu ứng âm thanh (SFX):**
-  - Âm trườn (Slither whoosh)
-  - Âm ngoạm táo giòn tan (Apple crunch)
-  - Âm kích hoạt cổng xoáy không gian (Portal open chime)
-  - Âm rơi tự do (Gravity whoosh)
-  - Âm va chạm bẫy gai (Spike hit)
-  - Âm chiến thắng giai điệu vui tươi (Victory arpeggio fanfare)
-- Bật/tắt BGM, SFX và Rung haptic độc lập trong mục Settings.
-
-### 6. 🛠️ Khắc phục triệt để toàn bộ lỗi Gameplay
-- ✅ **Lỗi không di chuyển:** Tách biệt luồng xử lý phím ảo D-Pad và cử chỉ vuốt, tối ưu hóa vùng chạm không bị xung đột, loại bỏ triệt để hiện tượng đứng hình hoặc nuốt input.
-- ✅ **Lỗi ăn táo:** Đồng bộ tọa độ lưới giữa đầu rắn và vị trí quả táo; khi chạm táo, rắn lập tức kích hoạt sự kiện ăn, phát âm thanh, kéo dài thân và kích hoạt hiệu ứng hạt táo.
-- ✅ **Lỗi cổng dịch chuyển:** 
-  - Khi chưa ăn hết táo, cổng ở trạng thái khóa (hiển thị ổ khóa và vòng tròn ma thuật màu tím). Nếu người chơi trườn vào cổng khi chưa đủ táo, game sẽ hiển thị thông báo: `🔒 Cổng đang khóa! Hãy thu thập đủ táo trước!`.
-  - Khi ăn hết quả táo cuối cùng, cổng xoáy bừng sáng rực rỡ và xoay tròn ma thuật kèm âm thanh kích hoạt. Người chơi chỉ cần di chuyển đầu rắn vào tâm cổng để lập tức qua màn.
-- ✅ **Cơ chế trọng lực & khối cứng:** Tính toán chính xác toàn bộ điểm tựa của các đốt thân rắn trên nền đất cứng; rơi tự do mượt mà khi mất điểm tựa.
+- 🍏 **iOS:** Built 100% with **Swift** & **SwiftUI** (locked to **Landscape** orientation, iOS 15.0+).
+- 🤖 **Android:** Built 100% with **Kotlin** & **Jetpack Compose** (locked to **Landscape** orientation, Android 7.0 / SDK 24+).
+- 📦 **Pre-built Android APK:** Ready-to-install `snake-puzzle.apk` included right in the root of this repository!
 
 ---
 
-## 🎮 Cách Điều Khiển & Phím Tắt
+## 🌟 Key Highlights in Master Edition
 
-| Thao tác | Mô tả |
+### 1. 📱 Landscape-First Design
+- Locked to `sensorLandscape` on Android and `UIInterfaceOrientationLandscape` on iOS.
+- Ergonomic Landscape HUD layout:
+  - **Thumb D-Pad:** Positioned on the left by default, or switchable to the right side in Settings for left/right-handed play.
+  - **Centered Puzzle Board:** Automatic aspect-ratio scaling (`Aspect Ratio Auto-fit`) with notch / Dynamic Island safe-area support.
+  - **Right-Side Action Controls:** Unlimited Undo, instant Reset, Skins selector, Levels map, Scoreboard, and Settings (audio & control preferences).
+  - **Top Status Bar:** Displays the current World, Level, remaining Apples, Hearts, Timer, Score, and live status banners.
+
+### 2. 🐍 Expressive 2.5D Animated Snake Character
+- 2.5D stylized cartoon snake with depth shading, drop shadows, and glossy scales.
+- Large expressive eyes with dynamic pupils that automatically look toward the next movement direction.
+- Playful flicking tongue, cute blushing cheeks, and an excited open mouth when approaching an apple.
+- Smoothly curving body segments that taper cleanly toward the tail.
+
+### 3. 🎭 5 Unique Snake Skins
+1. 🟢 **Apple Worm (Classic / Emerald):** Classic vibrant green scales with bright highlights and a lime-yellow belly.
+2. 🟡 **Golden Dragon:** Royal gold scales, gleaming amber dragon eyes, and mini dragon horns.
+3. 🟣 **Cyber Neon:** Futuristic glowing cyan and magenta body with neon accents.
+4. 🍓 **Strawberry Candy:** Sweet pastel pink finish with cute strawberry seed spots.
+5. 🌑 **Shadow Phantom:** Mysterious dark violet body outlined with a magical purple aura.
+
+### 4. 🌍 50 Complete Levels Across 5 Worlds (100% Solvable)
+All 50 levels have been analyzed, simulated, and **100% verified solvable using BFS (Breadth-First Search)**:
+- 🌿 **World 1: Green Meadows (Levels 1–10):** Learn core slithering, eating apples, bridging gaps, and reaching the portal.
+- 💎 **World 2: Crystal Caverns (Levels 11–20):** Sparkling crystal caves, tight rock mazes, and spike hazards.
+- 🏛️ **World 3: Sunken Ruins (Levels 21–30):** Mossy flooded ancient ruins, multi-tier step puzzles, and gravity challenges.
+- ☁️ **World 4: Sky Citadel (Levels 31–40):** Floating sky fortresses above bottomless chasms requiring precise drop planning.
+- 🌋 **World 5: Magma Core (Levels 41–50):** Fiery lava depths, dense spike traps, and master-level brain teasers.
+
+### 5. 🔊 Procedural Chiptune Audio Synthesizer
+- **Chiptune Background Music (BGM):** Automatically loops a gentle retro 8-bit adventure melody synthesized procedurally with zero external audio asset overhead.
+- **Sound Effects (SFX):**
+  - Slither whoosh
+  - Crisp apple crunch
+  - Dimensional portal activation chime
+  - Gravity drop whoosh
+  - Spike collision hit
+  - Cheerful victory arpeggio fanfare
+- Independently toggle BGM, SFX, and Haptic Feedback in Settings.
+
+### 6. 🛠️ Core Gameplay Polish & Bug Fixes
+- ✅ **Responsive Movement:** Separated virtual D-Pad input and swipe gesture pipelines with optimized hit targets to eliminate dropped inputs and movement freezes.
+- ✅ **Accurate Apple Consumption:** Synchronized grid coordinates between the snake's head and apples, triggering instant munch SFX, body growth, and particle effects.
+- ✅ **Portal Mechanics:**
+  - While apples remain, the portal stays locked (showing a padlock icon and a purple vortex ring). Entering it early displays: `🔒 Portal locked! Collect all apples first!`.
+  - Eating the final apple lights up and unlocks the spinning vortex with an activation chime. Slither into the portal center to clear the level.
+- ✅ **Rigid-Body Gravity Physics:** Accurately evaluates ground support across every body segment, dropping smoothly when unsupported.
+
+---
+
+## 🎮 Controls & Shortcuts
+
+| Control | Description |
 |---|---|
-| **D-Pad Ảo** | Chạm vào các mũi tên Lên, Xuống, Trái, Phải trên màn hình |
-| **Vuốt màn hình (Swipe)** | Vuốt nhanh theo hướng muốn rắn trườn |
-| **Undo (↩️)** | Quay lui 1 bước di chuyển (hoàn tác không giới hạn) |
-| **Reset (🔄)** | Đặt lại vị trí ban đầu của màn chơi |
-| **Skins (🎭)** | Mở tủ đồ chọn trang phục và hiệu ứng cho rắn |
-| **Levels (🗺️)** | Xem danh sách 50 màn chơi và số sao đã đạt |
-| **Settings (⚙️)** | Tùy chỉnh BGM, SFX, Rung, và Đổi tay cầm D-Pad (Trái / Phải) |
+| **Virtual D-Pad** | Tap the on-screen Up, Down, Left, and Right arrows |
+| **Swipe Gestures** | Swipe quickly in the direction you want the snake to slither |
+| **Undo (↩️)** | Step back one move (unlimited undo history) |
+| **Reset (🔄)** | Instantly restart the current level |
+| **Skins (🎭)** | Open the wardrobe to switch snake skins |
+| **Levels (🗺️)** | Browse all 50 levels and track earned stars |
+| **Scoreboard (🏆)** | View local Top 10 high scores |
+| **Settings (⚙️)** | Toggle BGM, SFX, Haptics, and D-Pad side (Left / Right) |
 
 ---
 
-## 📁 Cấu trúc Thư mục Dự án
+## 📁 Project Structure
 
 ```
 snake-puzzle-slither-to-eat/
-├── snake-puzzle.apk             # 📦 File APK debug đã build hoàn chỉnh (~15.6MB)
+├── snake-puzzle.apk             # 📦 Pre-built Android debug APK (~15.6MB)
 ├── levels/
-│   └── levels.json              # 50 màn chơi 5 Thế giới (100% BFS Solved)
-├── ios/                         # 🍏 Dự án Native iOS (Swift + SwiftUI)
+│   └── levels.json              # 50 levels across 5 worlds (100% BFS verified)
+├── ios/                         # 🍏 Native iOS project (Swift + SwiftUI)
 │   ├── Package.swift            # SPM Package Manifest
-│   ├── SnakePuzzle.xcodeproj    # File project Xcode chuẩn
+│   ├── SnakePuzzle.xcodeproj    # Standard Xcode project
 │   └── SnakePuzzle/
 │       ├── App/                 # SnakePuzzleApp.swift, Info.plist (Landscape locked)
 │       ├── Models/              # SnakeSkin, Position, Direction, CellType, GameState, Level
@@ -100,15 +101,15 @@ snake-puzzle-slither-to-eat/
 │       ├── Audio/               # SoundManager (CoreAudio / Tone & BGM Synthesizer)
 │       ├── Views/               # LandscapeGameHUD, GameBoardRenderer, Modals, Settings...
 │       └── Resources/           # levels.json
-└── android/                     # 🤖 Dự án Native Android (Kotlin + Jetpack Compose)
+└── android/                     # 🤖 Native Android project (Kotlin + Jetpack Compose)
     ├── build.gradle.kts
     ├── settings.gradle.kts
     ├── gradlew / gradlew.bat
     └── app/
         ├── build.gradle.kts
         └── src/main/
-            ├── AndroidManifest.xml   # Khóa sensorLandscape & Safe Area
-            ├── assets/levels.json    # 50 màn chơi đồng bộ
+            ├── AndroidManifest.xml   # sensorLandscape lock & Safe Area
+            ├── assets/levels.json    # Synced 50-level dataset
             ├── java/com/snakepuzzle/game/
             │   ├── MainActivity.kt   # Immersive Landscape Fullscreen
             │   ├── model/            # SnakeSkin, Position, Direction, CellType, GameState, Level
@@ -120,26 +121,26 @@ snake-puzzle-slither-to-eat/
 
 ---
 
-## 🚀 Cài đặt & Chạy Game
+## 🚀 Installation & Building
 
-### 1. Cài đặt trực tiếp file APK lên điện thoại Android
-File APK đã được biên dịch sẵn tại:
+### 1. Direct Android APK Installation
+The pre-compiled APK is located at:
 ```
 snake-puzzle.apk
 ```
-Bạn chỉ cần gửi file `snake-puzzle.apk` vào điện thoại Android qua Zalo / Telegram / Google Drive / cáp USB và nhấn Cài đặt (Install) để trải nghiệm ngay lập tức!
+Transfer `snake-puzzle.apk` to your Android device (via USB, Google Drive, or messaging app) and tap **Install** to play right away.
 
-### 2. Build lại mã nguồn Android qua dòng lệnh (Gradle)
+### 2. Rebuild Android from Source (Gradle)
 ```bash
 cd android
 ./gradlew assembleDebug
 ```
-File APK mới sẽ được tạo tại: `android/app/build/outputs/apk/debug/app-debug.apk`.
+The newly built APK will be generated at: `android/app/build/outputs/apk/debug/app-debug.apk`.
 
-### 3. Chạy dự án iOS trên macOS (Xcode)
-1. Mở file dự án trong Xcode:
+### 3. Run the iOS Project on macOS (Xcode)
+1. Open the Xcode project:
    ```bash
    open ios/SnakePuzzle.xcodeproj
    ```
-2. Chọn thiết bị giả lập (ví dụ iPhone 15 Pro Max) hoặc cắm iPhone thật.
-3. Bấm tổ hợp phím **Cmd + R** để chạy game ở chế độ màn hình ngang tự động.
+2. Select a Simulator (e.g. iPhone 15 Pro Max) or connect a physical iPhone.
+3. Press **Cmd + R** to build and run the game in automatic Landscape mode.

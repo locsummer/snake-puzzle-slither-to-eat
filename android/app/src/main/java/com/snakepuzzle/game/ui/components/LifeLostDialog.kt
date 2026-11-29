@@ -48,7 +48,7 @@ fun LifeLostDialog(
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Text(
-                    text = "💔 BẠN BỊ MẤT 1 TIM!",
+                    text = "💔 YOU LOST A HEART!",
                     fontSize = 18.sp,
                     fontWeight = FontWeight.Black,
                     color = Color(0xFFDC2626)
@@ -84,7 +84,7 @@ fun LifeLostDialog(
                             }
                         }
                         Text(
-                            text = "Còn lại $remainingLives / 3 tim. Hãy cẩn thận!",
+                            text = "$remainingLives / 3 hearts left. Be careful!",
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
                             color = Color(0xFFB91C1C)
@@ -106,7 +106,7 @@ fun LifeLostDialog(
                             colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF2563EB)),
                             modifier = Modifier.weight(1.2f).height(46.dp)
                         ) {
-                            Text("Hoàn Tác (Undo)", fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                            Text("Undo", fontWeight = FontWeight.Bold, fontSize = 13.sp)
                         }
                     }
 
@@ -116,7 +116,7 @@ fun LifeLostDialog(
                         colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF16A34A)),
                         modifier = Modifier.weight(1f).height(46.dp)
                     ) {
-                        Text("Tiếp Tục Chơi", fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                        Text("Continue", fontWeight = FontWeight.Bold, fontSize = 13.sp)
                     }
                 }
             }

@@ -49,14 +49,14 @@ fun DefeatDialog(
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Text(
-                    text = "💀 HẾT 3 TIM - GAME OVER!",
+                    text = "💀 OUT OF HEARTS - GAME OVER!",
                     fontSize = 18.sp,
                     fontWeight = FontWeight.Black,
                     color = SpikePoint
                 )
 
                 Text(
-                    text = "$reason • Bạn đã dùng hết cả 3 tim!",
+                    text = "$reason • You used all 3 hearts!",
                     fontSize = 12.sp,
                     fontWeight = FontWeight.Medium,
                     color = TextSecondary,
@@ -77,19 +77,19 @@ fun DefeatDialog(
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Text(
-                            text = "TỔNG ĐIỂM: $score PTS",
+                            text = "TOTAL SCORE: $score PTS",
                             fontSize = 15.sp,
                             fontWeight = FontWeight.Black,
                             color = Color(0xFF991B1B)
                         )
                         Text(
-                            text = "Dừng ở: LV $levelReached",
+                            text = "Reached: LV $levelReached",
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Bold,
                             color = Color(0xFF475569)
                         )
                         Text(
-                            text = "✅ Đã lưu kỷ lục!",
+                            text = "✅ Score saved!",
                             fontSize = 11.sp,
                             fontWeight = FontWeight.SemiBold,
                             color = Color(0xFF15803D)
@@ -113,7 +113,7 @@ fun DefeatDialog(
                             .weight(1.4f)
                             .height(46.dp)
                     ) {
-                        Text("🔄 CHƠI LẠI TỪ LV 1", fontSize = 13.sp, fontWeight = FontWeight.Black)
+                        Text("🔄 RESTART FROM LV 1", fontSize = 13.sp, fontWeight = FontWeight.Black)
                     }
 
                     OutlinedButton(
@@ -123,7 +123,7 @@ fun DefeatDialog(
                             .weight(1f)
                             .height(46.dp)
                     ) {
-                        Text("🏆 Bảng Điểm", fontWeight = FontWeight.Bold, fontSize = 12.sp, color = Color(0xFF1E3A8A))
+                        Text("🏆 Scoreboard", fontWeight = FontWeight.Bold, fontSize = 12.sp, color = Color(0xFF1E3A8A))
                     }
                 }
             }

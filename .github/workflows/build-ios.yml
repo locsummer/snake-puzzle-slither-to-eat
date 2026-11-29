@@ -97,6 +97,6 @@ jobs:
           gh release delete ios-v1.0 --cleanup-tag --yes || true
           gh release create ios-v1.0 SnakePuzzle.ipa \
             --title "Snake Puzzle iOS IPA (Sideloadly Ready)" \
-            --notes "Tải file SnakePuzzle.ipa bên dưới để cài đặt lên iPhone / iPad thông qua Sideloadly hoặc AltStore trên máy tính."
+            --notes "Download SnakePuzzle.ipa below to install on iPhone / iPad via Sideloadly or AltStore on your computer."
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

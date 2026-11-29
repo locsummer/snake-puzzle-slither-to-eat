@@ -13,7 +13,7 @@ public struct LifeLostModalView: View {
                 .ignoresSafeArea()
 
             VStack(spacing: 14) {
-                Text("💔 BẠN BỊ MẤT 1 TIM!")
+                Text("💔 YOU LOST A HEART!")
                     .font(.system(size: 22, weight: .black, design: .rounded))
                     .foregroundColor(Color(red: 0.86, green: 0.15, blue: 0.15))
 
@@ -30,7 +30,7 @@ public struct LifeLostModalView: View {
                         }
                     }
 
-                    Text("Còn lại \(remainingLives) / 3 tim. Hãy cẩn thận!")
+                    Text("\(remainingLives) / 3 hearts left. Be careful!")
                         .font(.system(size: 13, weight: .bold, design: .rounded))
                         .foregroundColor(Color(red: 0.73, green: 0.11, blue: 0.11))
                 }
@@ -45,7 +45,7 @@ public struct LifeLostModalView: View {
                         Button(action: onUndo) {
                             HStack {
                                 Image(systemName: "arrow.uturn.backward")
-                                Text("Hoàn tác (Undo)")
+                                Text("Undo")
                             }
                             .font(.system(size: 13, weight: .bold, design: .rounded))
                             .foregroundColor(.white)
@@ -57,7 +57,7 @@ public struct LifeLostModalView: View {
                     }
 
                     Button(action: onRetryLevel) {
-                        Text("Tiếp Tục")
+                        Text("Continue")
                             .font(.system(size: 13, weight: .bold, design: .rounded))
                             .foregroundColor(.white)
                             .frame(maxWidth: .infinity)

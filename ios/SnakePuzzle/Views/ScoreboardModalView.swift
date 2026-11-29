@@ -14,7 +14,7 @@ public struct ScoreboardModalView: View {
                     HStack(spacing: 6) {
                         Text("🏆")
                             .font(.system(size: 24))
-                        Text("BẢNG ĐIỂM KỶ LỤC")
+                        Text("HIGH SCORES")
                             .font(.system(size: 18, weight: .black, design: .rounded))
                             .foregroundColor(Color(red: 0.12, green: 0.23, blue: 0.54))
                     }
@@ -30,7 +30,7 @@ public struct ScoreboardModalView: View {
 
                 if scoreboard.isEmpty {
                     Spacer()
-                    Text("Chưa có kỷ lục nào!")
+                    Text("No scores recorded yet!")
                         .foregroundColor(.gray)
                     Spacer()
                 } else {
@@ -54,7 +54,7 @@ public struct ScoreboardModalView: View {
                                         Text("\(entry.score) PTS")
                                             .font(.system(size: 14, weight: .black, design: .rounded))
                                             .foregroundColor(Color(red: 0.06, green: 0.09, blue: 0.16))
-                                        Text("Màn đạt được: LV \(entry.levelReached)")
+                                        Text("Level reached: LV \(entry.levelReached)")
                                             .font(.system(size: 11, weight: .medium, design: .rounded))
                                             .foregroundColor(Color.gray)
                                     }
@@ -76,7 +76,7 @@ public struct ScoreboardModalView: View {
                 }
 
                 Button(action: onClose) {
-                    Text("Đóng")
+                    Text("Close")
                         .font(.system(size: 14, weight: .bold, design: .rounded))
                         .foregroundColor(.white)
                         .frame(maxWidth: .infinity)

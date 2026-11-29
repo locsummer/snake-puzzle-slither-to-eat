@@ -14,26 +14,26 @@ public struct DefeatModalView: View {
                 .ignoresSafeArea()
 
             VStack(spacing: 14) {
-                Text("💀 HẾT 3 TIM - GAME OVER!")
+                Text("💀 OUT OF HEARTS - GAME OVER!")
                     .font(.system(size: 22, weight: .black, design: .rounded))
                     .foregroundColor(Color(red: 0.88, green: 0.15, blue: 0.15))
 
-                Text("\(reason)\nBạn đã dùng hết cả 3 tim!")
+                Text("\(reason)\nYou used all 3 hearts!")
                     .font(.system(size: 14, weight: .medium, design: .rounded))
                     .foregroundColor(GameTheme.textSecondary)
                     .multilineTextAlignment(.center)
 
                 // Score Board Card
                 VStack(spacing: 6) {
-                    Text("TỔNG ĐIỂM: \(score) PTS")
+                    Text("TOTAL SCORE: \(score) PTS")
                         .font(.system(size: 18, weight: .black, design: .rounded))
                         .foregroundColor(Color(red: 0.60, green: 0.11, blue: 0.11))
 
-                    Text("Màn chơi dừng lại: LV \(levelReached)")
+                    Text("Level reached: LV \(levelReached)")
                         .font(.system(size: 13, weight: .bold, design: .rounded))
                         .foregroundColor(Color(red: 0.28, green: 0.33, blue: 0.41))
 
-                    Text("✅ Đã lưu kết quả vào Bảng Điểm Kỷ Lục!")
+                    Text("✅ Score saved to the High Scores!")
                         .font(.system(size: 12, weight: .semibold, design: .rounded))
                         .foregroundColor(Color(red: 0.08, green: 0.50, blue: 0.24))
                 }
@@ -46,7 +46,7 @@ public struct DefeatModalView: View {
                 // Action Buttons
                 VStack(spacing: 10) {
                     Button(action: onRestartFromBeginning) {
-                        Text("🔄 CHƠI LẠI TỪ LEVEL 1 (HỒI 3 TIM)")
+                        Text("🔄 RESTART FROM LEVEL 1 (3 HEARTS)")
                             .font(.system(size: 14, weight: .black, design: .rounded))
                             .foregroundColor(.white)
                             .frame(maxWidth: .infinity)
@@ -56,7 +56,7 @@ public struct DefeatModalView: View {
                     }
 
                     Button(action: onViewScoreboard) {
-                        Text("🏆 Xem Bảng Điểm Kỷ Lục")
+                        Text("🏆 View Scoreboard")
                             .font(.system(size: 14, weight: .bold, design: .rounded))
                             .foregroundColor(Color(red: 0.12, green: 0.23, blue: 0.54))
                             .frame(maxWidth: .infinity)

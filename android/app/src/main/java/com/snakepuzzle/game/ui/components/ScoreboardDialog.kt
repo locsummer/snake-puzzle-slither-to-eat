@@ -52,7 +52,7 @@ fun ScoreboardDialog(
                     ) {
                         Text("🏆", fontSize = 22.sp)
                         Text(
-                            text = "BẢNG ĐIỂM KỶ LỤC",
+                            text = "HIGH SCORES",
                             fontSize = 18.sp,
                             fontWeight = FontWeight.Black,
                             color = Color(0xFF1E3A8A)
@@ -68,7 +68,7 @@ fun ScoreboardDialog(
 
                 if (scoreboard.isEmpty()) {
                     Box(modifier = Modifier.weight(1f), contentAlignment = Alignment.Center) {
-                        Text("Chưa có lượt chơi nào!", color = Color.Gray)
+                        Text("No scores recorded yet!", color = Color.Gray)
                     }
                 } else {
                     LazyColumn(
@@ -121,7 +121,7 @@ fun ScoreboardDialog(
                                                 color = Color(0xFF0F172A)
                                             )
                                             Text(
-                                                text = "Màn đạt được: LV ${entry.levelReached}",
+                                                text = "Level reached: LV ${entry.levelReached}",
                                                 fontSize = 11.sp,
                                                 color = Color(0xFF64748B)
                                             )
@@ -148,7 +148,7 @@ fun ScoreboardDialog(
                     colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF2563EB)),
                     modifier = Modifier.fillMaxWidth().height(42.dp)
                 ) {
-                    Text("Đóng", fontWeight = FontWeight.Bold)
+                    Text("Close", fontWeight = FontWeight.Bold)
                 }
             }
         }

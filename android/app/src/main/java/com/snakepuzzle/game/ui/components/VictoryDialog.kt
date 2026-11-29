@@ -67,13 +67,13 @@ fun VictoryDialog(
                 ) {
                     Column {
                         Text(
-                            text = "🎉 HOÀN THÀNH MÀN CHƠI!",
+                            text = "🎉 LEVEL COMPLETE!",
                             fontSize = 17.sp,
                             fontWeight = FontWeight.Black,
                             color = Color(0xFF16A34A)
                         )
                         Text(
-                            text = "Màn $levelId: $levelName ($world)",
+                            text = "Level $levelId: $levelName ($world)",
                             fontSize = 12.sp,
                             fontWeight = FontWeight.SemiBold,
                             color = TextSecondary
@@ -117,14 +117,14 @@ fun VictoryDialog(
                             maxLines = 1
                         )
                         Text(
-                            text = "MÀN: +$levelScore PTS",
+                            text = "LEVEL: +$levelScore PTS",
                             fontSize = 12.sp,
                             fontWeight = FontWeight.Black,
                             color = Color(0xFF166534),
                             maxLines = 1
                         )
                         Text(
-                            text = "TỔNG: $totalScore PTS",
+                            text = "TOTAL: $totalScore PTS",
                             fontSize = 13.sp,
                             fontWeight = FontWeight.Black,
                             color = Color(0xFF14532D),
@@ -135,7 +135,7 @@ fun VictoryDialog(
 
                 if (isNewHighScore) {
                     Text(
-                        text = "🔥 KỶ LỤC MỚI (NEW RECORD)! 🔥",
+                        text = "🔥 NEW HIGH SCORE! 🔥",
                         fontSize = 11.sp,
                         fontWeight = FontWeight.Black,
                         color = Color(0xFFB45309)
@@ -161,7 +161,7 @@ fun VictoryDialog(
                             .height(48.dp)
                     ) {
                         Text(
-                            text = if (hasNextLevel) "NEXT LEVEL ▶" else "CHƠI LẠI",
+                            text = if (hasNextLevel) "NEXT LEVEL ▶" else "REPLAY",
                             fontSize = 15.sp,
                             fontWeight = FontWeight.Black,
                             color = Color.White
@@ -175,7 +175,7 @@ fun VictoryDialog(
                             .weight(1f)
                             .height(48.dp)
                     ) {
-                        Text("Chơi Lại", fontWeight = FontWeight.Bold, fontSize = 12.sp, color = TextPrimary)
+                        Text("Replay", fontWeight = FontWeight.Bold, fontSize = 12.sp, color = TextPrimary)
                     }
 
                     OutlinedButton(
@@ -185,7 +185,7 @@ fun VictoryDialog(
                             .weight(1f)
                             .height(48.dp)
                     ) {
-                        Text("Chọn Màn", fontWeight = FontWeight.Bold, fontSize = 12.sp, color = TextSecondary)
+                        Text("Levels", fontWeight = FontWeight.Bold, fontSize = 12.sp, color = TextSecondary)
                     }
                 }
             }

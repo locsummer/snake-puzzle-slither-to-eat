@@ -27,11 +27,11 @@ public struct VictoryModalView: View {
                 // Header with Title and Stars in one row
                 HStack(alignment: .center) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("🎉 HOÀN THÀNH MÀN CHƠI!")
+                        Text("🎉 LEVEL COMPLETE!")
                             .font(.system(size: 17, weight: .black, design: .rounded))
                             .foregroundColor(Color(red: 0.09, green: 0.64, blue: 0.29))
 
-                        Text("Màn \(levelId): \(levelName) (\(world))")
+                        Text("Level \(levelId): \(levelName) (\(world))")
                             .font(.system(size: 12, weight: .semibold, design: .rounded))
                             .foregroundColor(GameTheme.textSecondary)
                     }
@@ -56,13 +56,13 @@ public struct VictoryModalView: View {
 
                     Spacer()
 
-                    Text("MÀN NÀY: +\(levelScore) PTS")
+                    Text("LEVEL: +\(levelScore) PTS")
                         .font(.system(size: 12, weight: .black, design: .rounded))
                         .foregroundColor(Color(red: 0.09, green: 0.40, blue: 0.20))
 
                     Spacer()
 
-                    Text("TỔNG: \(totalScore) PTS")
+                    Text("TOTAL: \(totalScore) PTS")
                         .font(.system(size: 14, weight: .black, design: .rounded))
                         .foregroundColor(Color(red: 0.08, green: 0.33, blue: 0.18))
                 }
@@ -73,7 +73,7 @@ public struct VictoryModalView: View {
                 .cornerRadius(12)
 
                 if isNewHighScore {
-                    Text("🔥 KỶ LỤC MỚI (NEW RECORD)! 🔥")
+                    Text("🔥 NEW HIGH SCORE! 🔥")
                         .font(.system(size: 11, weight: .black, design: .rounded))
                         .foregroundColor(Color(red: 0.71, green: 0.33, blue: 0.04))
                 }
@@ -82,7 +82,7 @@ public struct VictoryModalView: View {
                 HStack(spacing: 10) {
                     Button(action: onNextLevel) {
                         HStack {
-                            Text(hasNextLevel ? "NEXT LEVEL ▶" : "Chơi Lại")
+                            Text(hasNextLevel ? "NEXT LEVEL ▶" : "REPLAY")
                             Image(systemName: "arrow.right.circle.fill")
                         }
                         .font(.system(size: 15, weight: .black, design: .rounded))
@@ -96,7 +96,7 @@ public struct VictoryModalView: View {
                     }
 
                     Button(action: onReplay) {
-                        Text("Chơi Lại")
+                        Text("Replay")
                             .font(.system(size: 13, weight: .bold, design: .rounded))
                             .foregroundColor(GameTheme.textPrimary)
                             .padding(.horizontal, 12)
@@ -106,7 +106,7 @@ public struct VictoryModalView: View {
                     }
 
                     Button(action: onSelectLevel) {
-                        Text("Chọn Màn")
+                        Text("Levels")
                             .font(.system(size: 13, weight: .bold, design: .rounded))
                             .foregroundColor(GameTheme.textSecondary)
                             .padding(.horizontal, 12)

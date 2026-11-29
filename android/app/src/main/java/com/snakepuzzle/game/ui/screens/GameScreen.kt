@@ -251,7 +251,7 @@ fun GameScreen() {
                     highScore = repository.highScore,
                     levelReached = currentLevel.id,
                     onRestartFromBeginning = {
-                        // "khi hết 3 tim sẽ thua lưu lại điểm vào bảng điểm và trở về lv1"
+                        // When all 3 hearts are lost, save the score to the scoreboard and restart from Level 1
                         loadLevel(0, keepScore = 0, keepLives = 3)
                     },
                     onViewScoreboard = {

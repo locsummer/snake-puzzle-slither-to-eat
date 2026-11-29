@@ -255,7 +255,7 @@ fun LandscapeGameHUD(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(6.dp)
             ) {
-                // Scoreboard (Bảng Điểm)
+                // Scoreboard
                 GlossyBubbleButton(
                     icon = Icons.Default.EmojiEvents,
                     contentDescription = "Scoreboard",
